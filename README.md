@@ -2,6 +2,8 @@
 
 Ask before Claude Code uses Antigravity, project by project.
 
+The full write-up, with test numbers and the terms to check, is on the blog: [Claude Code can't make images. I connected it to Antigravity.](https://animeshmishra.dev/blog/claude-code-antigravity-image-generation)
+
 An installer that lets [Claude Code](https://claude.com/claude-code) hand whole jobs to Google's Antigravity CLI (`agy`), only in projects where you have said yes.
 
 Full write-up, with the skill, the subagent, test results and the terms to check first: [Claude Code + Antigravity image generation](https://animeshmishra.dev/blog/claude-code-antigravity-image-generation).
