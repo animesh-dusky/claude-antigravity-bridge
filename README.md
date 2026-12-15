@@ -4,6 +4,8 @@ Ask before Claude Code uses Antigravity, project by project.
 
 An installer that lets [Claude Code](https://claude.com/claude-code) hand whole jobs to Google's Antigravity CLI (`agy`), only in projects where you have said yes.
 
+Full write-up, with the skill, the subagent, test results and the terms to check first: [Claude Code + Antigravity image generation](https://animeshmishra.dev/blog/claude-code-antigravity-image-generation).
+
 ## What happens
 
 1. You open Claude Code in a project with no decision recorded. A session-start hook tells Claude to ask whether you want to set up Antigravity.
