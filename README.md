@@ -64,3 +64,7 @@ This project is not affiliated with Google or Anthropic.
 ## Testing
 
 Run in a temporary home folder: installing, installing twice, and the hook's output for new, enabled, declined and non-project folders. The question flow inside a live Claude Code session has not been verified yet.
+
+## License
+
+[MIT](LICENSE)
